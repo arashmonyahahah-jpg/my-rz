@@ -1,10 +1,10 @@
 /* ===== CONFIG: edit these values; empty values keep their features hidden ===== */
 const CONFIG = {
-  siteUrl:  "",   // Final GitHub Pages URL, e.g. https://username.github.io/portfolio/
+  siteUrl:  "https://arashmonyahahah-jpg.github.io/my-rz/",
   github:   "",   // GitHub profile URL (pending)
   linkedin: "",   // Optional
   cvFile:   "",   // e.g. "assets/arash-heidari-cv.pdf" once the final CV exists
-  qrImage:  ""    // e.g. "assets/cv-qr.png" once the real QR code is supplied
+  qrImage:  "assets/cv-qr.png"
 };
 
 const $ = (s) => document.querySelector(s);
